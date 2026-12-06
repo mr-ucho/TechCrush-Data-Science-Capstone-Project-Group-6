@@ -20,8 +20,8 @@
 | 9 | Moh | Team C | Modeling Lead | Pending |
 | 10 | Chris | Team C | Data Modeling | Pending |
 | 11 | Morire | Team C | Data Modeling | Pending |
-| 12 | Victoria | Team D | Documentation | Pending |
-| 13 | To be confirmed | Team D | Presentation Slides | Pending |
+| 12 | Gaius | Team D | Documentation | Pending |
+| 13 | Victoria | Team D | Presentation Slides | Pending |
 
 ## 2. Contribution Records
 
