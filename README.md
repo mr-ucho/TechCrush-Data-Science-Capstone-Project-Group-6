@@ -76,7 +76,7 @@ The dataset contains the following features:
 10. Abdulkadir  
 11. Neme
 12. Olive
-13. Additional participant – Name to be added
+13. Gaius
 
 ## Project Deliverables
 
