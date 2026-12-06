@@ -67,13 +67,13 @@ The dataset contains the following features:
 1. Diemiruaye – Project Lead
 2. Roger
 3. Sofiat
-4. Ehiji
+4. Ehijie
 5. Morire
 6. Chris
 7. Victoria
 8. Kiblat
 9. Moh
-10. Abdul
+10. Abdulkadir  
 11. Neme
 12. Olive
 13. Additional participant – Name to be added
