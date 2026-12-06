@@ -14,8 +14,8 @@
 | 3 | Sofiat | Team A | Data Cleaning Lead | Pending |
 | 4 | Neme | Team A | Data Cleaning | Pending |
 | 5 | Olive | Team A | Data Cleaning | Pending |
-| 6 | Abdul | Team B | EDA Lead | Pending |
-| 7 | Ehiji | Team B | Exploratory Data Analysis | Pending |
+| 6 | Abdulkadir | Team B | EDA Lead | Pending |
+| 7 | Ehijie | Team B | Exploratory Data Analysis | Pending |
 | 8 | Kiblat | Team B | Exploratory Data Analysis | Pending |
 | 9 | Moh | Team C | Modeling Lead | Pending |
 | 10 | Chris | Team C | Data Modeling | Pending |
