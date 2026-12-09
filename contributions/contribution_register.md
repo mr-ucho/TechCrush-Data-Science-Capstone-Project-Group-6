@@ -22,6 +22,7 @@
 | 11 | Morire | Team C | Data Modeling | Pending |
 | 12 | Gaius | Team D | Documentation | Pending |
 | 13 | Victoria | Team D | Presentation Slides | Pending |
+| 14 | Ariri | Team D | Documentation and Project publication | Pending |
 
 ## 2. Contribution Records
 
