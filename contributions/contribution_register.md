@@ -29,11 +29,11 @@
 Individual contributions will be recorded as work is submitted and reviewed.
 
 | Contributor | Task Completed | Files Submitted | Date Submitted | GitHub Commit | Review Status |
-|---|---|---|---|---|---|
-| | | | | | |
-| | | | | | |
-| | | | | | |
-
+|-Morireoluwa Olagoke--|---|---|---|---|---|
+| Modelling Documentation| | | | | |
+|9th December 2026| | | | | |
+|docs : add Modeling Documentation| | | | | |
+Completed 
 Additional entries should be added as project activities progress.
 
 ## 3. Contribution Tracking Guidelines
