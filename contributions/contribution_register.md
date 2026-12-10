@@ -10,15 +10,15 @@
 | No. | Name | Team | Role / Responsibility | Status |
 |---:|---|---|---|---|
 | 1 | Diemiruaye | Project Management | Project Lead | Ongoing |
-| 2 | Roger | Team D | Integration Lead | Pending |
-| 3 | Sofiat | Team A | Data Cleaning Lead | Pending |
-| 4 | Neme | Team A | Data Cleaning | Pending |
-| 5 | Olive | Team A | Data Cleaning | Pending |
-| 6 | Abdulkadir | Team B | EDA Lead | Pending |
-| 7 | Ehijie | Team B | Exploratory Data Analysis | Pending |
-| 8 | Kiblat | Team B | Exploratory Data Analysis | Pending |
-| 9 | Moh | Team C | Modeling Lead | Pending |
-| 10 | Chris | Team C | Data Modeling | Pending |
+| 2 | Roger | Team D | Integration Lead | Completed |
+| 3 | Sofiat | Team A | Data Cleaning Lead | Completed |
+| 4 | Neme | Team A | Data Cleaning | Completed |
+| 5 | Olive | Team A | Data Cleaning | Completed |
+| 6 | Abdulkadir | Team B | EDA Lead | Completed |
+| 7 | Ehijie | Team B | Exploratory Data Analysis | Completed |
+| 8 | Kiblat | Team B | Exploratory Data Analysis | Completed |
+| 9 | Moh | Team C | Modeling Lead | Completed |
+| 10 | Chris | Team C | Data Modeling | Completed |
 | 11 | Morire | Team C | Data Modeling | Completed |
 | 12 | Gaius | Team D | Documentation | Completed |
 | 13 | Victoria | Team D | Presentation Slides | Completed |
