@@ -19,10 +19,10 @@
 | 8 | Kiblat | Team B | Exploratory Data Analysis | Pending |
 | 9 | Moh | Team C | Modeling Lead | Pending |
 | 10 | Chris | Team C | Data Modeling | Pending |
-| 11 | Morire | Team C | Data Modeling | Completed|
-| 12 | Gaius | Team D | Documentation | Pending |
-| 13 | Victoria | Team D | Presentation Slides | Pending |
-| 14 | Ariri | Team D | Documentation and Project publication | Pending |
+| 11 | Morire | Team C | Data Modeling | Completed |
+| 12 | Gaius | Team D | Documentation | Completed |
+| 13 | Victoria | Team D | Presentation Slides | Completed |
+| 14 | Ariri | Team D | Documentation and Project publication | Completed |
 
 ## 2. Contribution Records
 
